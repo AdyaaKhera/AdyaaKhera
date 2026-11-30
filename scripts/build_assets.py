@@ -362,8 +362,8 @@ def illus_scara():
     vals = ["0"] + [str(v) for _, v in car_op]
     return f'''
 {slot_outline}{stack_svg}{"".join(placed)}
-<text x="140" y="196" class="mono" fill="{MUTED}" font-size="10" text-anchor="middle">STACK A · 10</text>
-<text x="460" y="196" class="mono" fill="{MUTED}" font-size="10" text-anchor="middle">STACK B · 5</text>
+<text x="140" y="196" class="mono" fill="{MUTED}" font-size="10" text-anchor="middle">10-CHIP STACK</text>
+<text x="460" y="196" class="mono" fill="{MUTED}" font-size="10" text-anchor="middle">5-CHIP STACK</text>
 <text x="300" y="28" class="mono" fill="{MUTED}" font-size="10" text-anchor="middle" letter-spacing="1.5">3 x 5 TARGET PATTERN</text>
 <path fill="{GOLD}" fill-opacity="0.9" d="{carry[0]}" opacity="0">{anim("d", carry + [carry[0]], dur)}<animate attributeName="opacity" dur="{dur}s" repeatCount="indefinite" calcMode="discrete" keyTimes="{";".join(kt)}" values="{";".join(vals)}"/></path>
 {path_anim(arm, dur, f'fill="none" stroke="{STEEL}" stroke-width="12" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"')}
