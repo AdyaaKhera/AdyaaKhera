@@ -385,8 +385,8 @@ def build_cards():
          "Animation of a rover crossing terrain with an ultrasonic sensor and a cycling mission state machine.")
     card("neural-ik", "03", "LEARNING-BASED CONTROL",
          "Neural Inverse Kinematics",
-         ["An MLP trained from scratch maps end-effector targets", "to joint angles, validated against forward kinematics."],
-         [("2-DOF", "PLANAR ARM"), ("MLP", "PYTORCH"), ("FK", "VALIDATION")], illus_ik(),
+         ["An MLP trained from scratch maps end-effector targets", "to joint angles, rendered live with forward kinematics."],
+         [("2-DOF", "PLANAR ARM"), ("MLP", "PYTORCH"), ("FK", "RENDERING")], illus_ik(),
          "Animation of a neural network and a robot arm reaching successive target points.")
     card("scara-chip-placement", "04", "INDUSTRIAL ROBOTICS",
          "Yamaha SCARA Chip Placement",
