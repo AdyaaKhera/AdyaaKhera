@@ -32,11 +32,18 @@ I'm a junior in Robotics at Purdue University and an undergraduate researcher at
   </tr>
 </table>
 
+## GitHub Stats
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/stats/overview.svg" width="100%" alt="GitHub activity statistics"></td>
+    <td width="50%"><img src="assets/stats/languages.svg" width="100%" alt="Top languages"></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="assets/stats/streak.svg" width="100%" alt="Contribution streak and calendar"></td>
+  </tr>
+</table>
+
 ## Skills
 
-- **Robot learning:** PyTorch, LeRobot, diffusion policies, computer vision
-- **Simulation:** Isaac Sim, Isaac Lab, MuJoCo
-- **Control:** kinematics, motion planning, feedback control, state estimation
-- **Embedded:** C/C++, Python, Arduino, Raspberry Pi, sensor integration
-- **Industrial:** FANUC, Yamaha SCARA
-- **Engineering:** CAD, 3D printing, hardware debugging
+<img src="assets/cards/skills.svg" width="100%" alt="Skills. Robot learning: PyTorch, LeRobot, diffusion policies, reinforcement learning (PPO), vision-language model agents, OpenCV. Simulation: Isaac Sim, Isaac Lab, MuJoCo, CoppeliaSim, ROS 2. Robots: Franka Panda, YAM bimanual arms, UR5e, SO-ARM 101, FANUC, Yamaha SCARA. Control: kinematics, motion planning, feedback control, state estimation. Embedded: Python, C, C++, Arduino, Raspberry Pi, sensor integration. Engineering: CAD, 3D printing, hardware debugging, HPC with Slurm.">

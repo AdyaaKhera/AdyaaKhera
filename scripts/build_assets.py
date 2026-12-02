@@ -150,7 +150,7 @@ def card(name, idx, cat, title, lines, stats, illus, desc):
 <rect x="12" y="12" width="{CW-24}" height="{IH}" rx="10" fill="{PANEL}"/>
 <g clip-path="url(#ic)"><rect x="12" y="12" width="{CW-24}" height="{IH}" fill="url(#g)"/>{illus}</g>
 {corner_marks(12, 12, CW-24, IH, 12, GOLD, 0.5)}
-<text x="32" y="268" class="mono" fill="{GOLD}" font-size="12" letter-spacing="2.5">{idx}  /  {esc(cat)}</text>
+<text x="32" y="268" class="mono" fill="{GOLD}" font-size="12" letter-spacing="2.5">{esc(cat)}</text>
 <text x="31" y="298" class="sans" fill="{TEXT}" font-size="25" font-weight="700">{esc(title)}</text>
 {body_lines}
 <line x1="32" y1="360" x2="{CW-32}" y2="360" stroke="{LINE}"/>

@@ -31,7 +31,7 @@
   <text x="40" y="96">WATCHDOG</text><text x="40" y="110" fill="#8F9AB5">900 ms auto-stop</text>
 </g></g>
 <path d="M12,24 L12,12 L24,12 M576,12 L588,12 L588,24 M588,230 L588,242 L576,242 M24,242 L12,242 L12,230" fill="none" stroke="#7B97E8" stroke-opacity="0.5" stroke-width="1.5"/>
-<text x="32" y="268" class="mono" fill="#7B97E8" font-size="12" letter-spacing="2.5">02  /  FIELD ROBOTICS · EMBEDDED</text>
+<text x="32" y="268" class="mono" fill="#7B97E8" font-size="12" letter-spacing="2.5">FIELD ROBOTICS · EMBEDDED</text>
 <text x="31" y="298" class="sans" fill="#F3F5FA" font-size="25" font-weight="700">NEXUS Exploration Rover</text>
 <text x="32" y="320" class="sans" fill="#8F9AB5" font-size="17">Rover, firmware, telemetry and mission-control dashboard</text><text x="32" y="344" class="sans" fill="#8F9AB5" font-size="17">built from scratch in 36 hours, with layered motor safety.</text>
 <line x1="32" y1="360" x2="568" y2="360" stroke="#1e2638"/>
