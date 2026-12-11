@@ -10,6 +10,8 @@ import json
 import os
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.request
 
 USER = os.environ.get("STATS_USER", "AdyaaKhera")
@@ -46,8 +48,18 @@ def gql(query, **variables):
         data=json.dumps({"query": query, "variables": variables}).encode(),
         headers={"Authorization": f"bearer {token()}", "User-Agent": "profile-stats"},
     )
-    with urllib.request.urlopen(req, timeout=60) as r:
-        body = json.load(r)
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                body = json.load(r)
+            break
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
+            transient = not isinstance(e, urllib.error.HTTPError) or e.code in (429, 500, 502, 503, 504)
+            if not transient or attempt == 4:
+                raise
+            wait = 2 ** attempt * 5
+            print(f"GraphQL request failed ({e}); retrying in {wait}s", file=sys.stderr)
+            time.sleep(wait)
     if body.get("errors"):
         raise RuntimeError(body["errors"])
     return body["data"]
