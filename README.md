@@ -16,19 +16,20 @@ I'm a junior in Robotics at Purdue University and an undergraduate researcher at
 
 **Publications**
 
-- *MVP-Tac: A Miniaturized Dual-Modal Vision and Photoelastic Tactile Sensor for Robot-Assisted Minimally Invasive Surgery*. IROS 2026 (accepted). [Paper](https://arxiv.org/abs/2607.18660) · [Project page](https://mvp-tac.github.io)
+- *SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation*. arXiv 2026. [Paper](https://arxiv.org/abs/2612.06044) · [Project page](https://seeingtouch.github.io)
 - *LuxTac: A Flexible, Scalable, and Open-Source Optical Taxel Array with Distributed Three-Axis Force Sensing for Tactile Robot Learning*. arXiv 2026. [Paper](https://arxiv.org/abs/2611.23575) · [Project page](https://luxtac.github.io)
+- *MVP-Tac: A Miniaturized Dual-Modal Vision and Photoelastic Tactile Sensor for Robot-Assisted Minimally Invasive Surgery*. IROS 2026 (accepted). [Paper](https://arxiv.org/abs/2607.18660) · [Project page](https://mvp-tac.github.io)
 
 ## Projects
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/AdyaaKhera/peg-transfer"><img src="assets/cards/peg-transfer-blue.svg" width="100%" alt="FLS Peg Transfer Benchmark"></a></td>
-    <td width="50%"><a href="https://github.com/AdyaaKhera/mars_rover"><img src="assets/cards/nexus-blue.svg" width="100%" alt="NEXUS Exploration Rover"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/peg-transfer"><img src="assets/clips/peg-transfer.webp" width="100%" alt="Two robot arms picking up colored triangles and moving them between pegs"></a><br><a href="https://github.com/AdyaaKhera/peg-transfer"><b>FLS Peg Transfer Benchmark</b></a><br><sub>A vision-language model guides two robot arms through a surgical skills exam in simulation.</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/mars_rover"><img src="assets/clips/nexus.webp" width="100%" alt="An orange four-wheeled rover driving across a table"></a><br><a href="https://github.com/AdyaaKhera/mars_rover"><b>NEXUS Exploration Rover</b></a><br><sub>An exploration rover built from scratch in 36 hours, with live telemetry and hazard detection.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/AdyaaKhera/Neural-IK-RoboticArmSimulation"><img src="assets/cards/neural-ik-blue.svg" width="100%" alt="Neural Inverse Kinematics"></a></td>
-    <td width="50%"><a href="https://github.com/AdyaaKhera/YamahaChipPlacement"><img src="assets/cards/scara-chip-placement-blue.svg" width="100%" alt="Yamaha SCARA Chip Placement"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/robot-dog"><img src="assets/clips/robot-dog.webp" width="100%" alt="A small LEGO robot dog with an OLED face walking toward the camera"></a><br><a href="https://github.com/AdyaaKhera/robot-dog"><b>Robot Dog</b></a><br><sub>A LEGO quadruped on a Raspberry Pi Pico. In progress.</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/self-balancing-robot"><img src="assets/clips/self-balancing.webp" width="100%" alt="Two clips of a two-wheeled robot balancing on a wood floor"></a><br><a href="https://github.com/AdyaaKhera/self-balancing-robot"><b>Self-Balancing Robot</b></a><br><sub>Stays up on two wheels by driving toward the fall. In progress.</sub></td>
   </tr>
 </table>
 
