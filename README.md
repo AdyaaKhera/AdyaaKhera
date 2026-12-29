@@ -24,12 +24,12 @@ I'm a junior in Robotics at Purdue University and an undergraduate researcher at
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/robot-dog"><img src="assets/clips/robot-dog.webp" width="100%" alt="A small LEGO robot dog with an OLED face walking toward the camera"></a><br><a href="https://github.com/AdyaaKhera/robot-dog"><b>Robot Dog</b></a> <img src="https://img.shields.io/badge/In_progress-1F3FA6?style=flat-square" alt="In progress" align="top"><br><sub>A LEGO quadruped on a Raspberry Pi Pico.</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/robot-dog"><img src="assets/clips/robot-dog.webp" width="100%" alt="A small LEGO robot dog with an OLED face walking toward the camera"></a><br><a href="https://github.com/AdyaaKhera/robot-dog"><b>Robot Dog</b></a> · <i>In progress</i><br><sub>A LEGO quadruped on a Raspberry Pi Pico.</sub></td>
     <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/mars_rover"><img src="assets/clips/nexus.webp" width="100%" alt="An orange four-wheeled rover driving across a table"></a><br><a href="https://github.com/AdyaaKhera/mars_rover"><b>NEXUS Exploration Rover</b></a><br><sub>An exploration rover built from scratch in 36 hours, with live telemetry and hazard detection.</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/peg-transfer"><img src="assets/clips/peg-transfer.webp" width="100%" alt="Two robot arms picking up colored triangles and moving them between pegs"></a><br><a href="https://github.com/AdyaaKhera/peg-transfer"><b>FLS Peg Transfer Benchmark</b></a><br><sub>A vision-language model guides two robot arms through a surgical skills exam in simulation.</sub></td>
-    <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/self-balancing-robot"><img src="assets/clips/self-balancing.webp" width="100%" alt="Two clips of a two-wheeled robot balancing on a wood floor"></a><br><a href="https://github.com/AdyaaKhera/self-balancing-robot"><b>Self-Balancing Robot</b></a> <img src="https://img.shields.io/badge/In_progress-1F3FA6?style=flat-square" alt="In progress" align="top"><br><sub>Stays up on two wheels by driving toward the fall.</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/AdyaaKhera/self-balancing-robot"><img src="assets/clips/self-balancing.webp" width="100%" alt="Two clips of a two-wheeled robot balancing on a wood floor"></a><br><a href="https://github.com/AdyaaKhera/self-balancing-robot"><b>Self-Balancing Robot</b></a> · <i>In progress</i><br><sub>Stays up on two wheels by driving toward the fall.</sub></td>
   </tr>
 </table>
 
